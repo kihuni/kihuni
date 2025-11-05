@@ -7,8 +7,6 @@ With over **2 years of professional experience** in Python/Django, I’ve worked
 
 ---
 
-💼 Currently working as a Community Manager at SpaceYaTech
-
 
 ## 🚀 What I Do
 🔧 Backend Development
