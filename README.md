@@ -1,38 +1,34 @@
-# 👋 Hi, I'm Stephen Kihuni
+# 👋 Hi, I'm Stephen
 
-**Backend Engineer | Django & API Specialist | Scalable, Secure Systems**
+**Backend Engineer → Database Engineering | Django Contributor**
 
-I design and build **secure, high-performance backend systems** with a focus on clean architecture, scalability, and maintainability.  
-With over **2 years of professional experience** in Python/Django, I’ve worked on **Financial application, healthcare, telemedicine, and real-time collaboration platforms**, taking projects from idea to production.
+I'm a Python backend engineer going deep on **databases and data systems**. I build, break, and document what I learn  at **[DEV.to](https://dev.to/kihuni)**.
 
 ---
 
+## 🧭 What I'm Doing Now
 
-## 🚀 What I Do
-🔧 Backend Development
-Tech: Python · Django · DRF
+- **Contributing to Django core** as a Djangonaut, with merged PRs and now working in the **ORM / database layer**
+- **Going deep on Database Engineering:** PostgreSQL, SQL, SQLAlchemy, query planning, transactions
 
-Databases: PostgreSQL · MySQL · Redis
+## 🛠️ Stack
 
-APIs: REST · OpenAPI/Swagger · JWT · OAuth2
+- **Languages:** Python, SQL
+- **Frameworks:** Django, DRF, FastAPI
+- **Data:** PostgreSQL, Redis
+- **Tooling:** Docker, GitHub Actions, CI/CD, AWS
 
-## ☁️ DevOps & Deployment
-Docker · GitHub Actions · CI/CD
+## 📚 Currently Learning
 
-AWS · Heroku · DigitalOcean
+- Python internals and async programming
+- Computer networking (top-down)
 
-## ✍️ Technical Writing
-I write tutorials, guides, and docs for developers at [DEV.to](https://dev.to/kihuni)
+## ✍️ Writing & Content
 
-💼 Let's Work Together
+I write and teach what I learn at **[DEV.to](https://dev.to/kihuni)**
 
-Open to:
+## 📫 Connect
 
-- Freelance & Contract Work
+[Email](mailto:stephenkihuni55@gmail.com) · [X @Skihuni](https://twitter.com/Skihuni) · [LinkedIn](https://www.linkedin.com/in/kihuni/) · [DEV.to](https://dev.to/kihuni)
 
-- Writing & Documentation
-
-📫 stephenkihuni55@gmail.com
-🐦 @Skihuni · 🔗[linkedin](https://www.linkedin.com/in/kihuni/)
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Kihuni&show_icons=true&theme=radical" width="48%" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kihuni&layout=compact&theme=radical" width="48%" /> </p>
+> *Documenting the journey: one commit, one post at a time.*
