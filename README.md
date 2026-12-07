@@ -8,7 +8,7 @@ I'm a Python backend engineer going deep on **databases and data systems**. I bu
 
 ## 🧭 What I'm Doing Now
 
-- **Contributing to Django core** as a Djangonaut, with merged PRs and now working in the **ORM / database layer**
+- **Contributing to Django core**, with merged PRs and now working in the **ORM / database layer**
 - **Going deep on Database Engineering:** PostgreSQL, SQL, SQLAlchemy, query planning, transactions
 
 ## 🛠️ Stack
